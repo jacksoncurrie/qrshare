@@ -26,7 +26,7 @@
   "dependencies": {
     "qr-scanner": "^1.4.2",
     "qrcode": "^1.5.4",
-    "vue": "^3.5.32",
+    "vue": "^3.5.48",
     "vue-router": "^5.0.4"
   },
   "devDependencies": {
